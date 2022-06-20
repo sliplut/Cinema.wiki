@@ -22,3 +22,9 @@ Você encontra a função "se", todas as funções de uma calculadora.
 E isso é essencial pra programação.
 Você pode fazer frequência, e o financeiro de um grupo pra aprender.
 Quando chegar em uma linguagem java, por exemplo, não vai ser tão difícil.
+
+A maioria das linguagens de programação, 
+não reconhecem o que queremos dizer quando esta escrita de uma forma errada.
+Se não estiver exatamente como o protocolo, o sistema não vai ler.
+Então não esqueça de letras minúsculas, maiúsculas, prontos.
+A maioria das vezes tem que ser como é.
