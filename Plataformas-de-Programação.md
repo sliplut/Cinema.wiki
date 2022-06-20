@@ -1,0 +1,18 @@
+Como é uma boa plataforma de programação?
+
+Eu gosto daquelas que tem a opção de divisão no meio da tela. 
+De um lado tem o código, e do outro o Preview.
+
+Qual é a base de um código?
+
+Tudo tem um começo, um meio e um fim.
+Uma entrada, um processo e uma saída.
+Se você não terminar o que começou, 
+ou não anunciar que começou,
+ou não preencher o processo,
+Pode dar um bug.
+
+Você pode programar desde o bloco de notas 
+até a plataforma eclipse.
+Pra falar a verdade o bloco de notas e o html não são só que parecem.
+Descobri que por ali você pode abrir portas pra muitos lugares e Ips.
