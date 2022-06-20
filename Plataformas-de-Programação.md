@@ -16,3 +16,9 @@ Você pode programar desde o bloco de notas
 até a plataforma eclipse.
 Pra falar a verdade o bloco de notas e o html não são só que parecem.
 Descobri que por ali você pode abrir portas pra muitos lugares e Ips.
+
+Mas o melhor lugar pra se aprender a programar é na planilha de excel.
+Você encontra a função "se", todas as funções de uma calculadora.
+E isso é essencial pra programação.
+Você pode fazer frequência, e o financeiro de um grupo pra aprender.
+Quando chegar em uma linguagem java, por exemplo, não vai ser tão difícil.
