@@ -1,9 +1,7 @@
 Quem são profissionais de estúdio?
 
-Você conhece o cinegrafista, o vídeo maker.
-O roteirista,
-O coreografo,
-Ator,
+Você conhece o cinegrafista, o vídeo maker, roteirista,
+o coreografo, Ator,
 figurantes,
 compositor de música,
 Diretor geral.
