@@ -1,6 +1,6 @@
 Quem são profissionais de estúdio?
 
-Existe o cinegrafista, o vídeo maker.
+Você conhece o cinegrafista, o vídeo maker.
 O roteirista,
 O coreografo,
 Ator,
@@ -8,9 +8,9 @@ figurantes,
 compositor de música,
 Diretor geral.
 
-Vamos falar de filmes em geral. De um um filme longa, curta e até um clipe de música.
+Refere-se a filmes em geral. De um um filme longa, curta e até um clipe de música.
 
-Em um filme de longa muitas vezes acontece no dia a dia. Encontram uma trama interessante no serviço, ou na universidade. Um roteiro que vai se desenrolar e acontece.
+Mas na verdade, Em um filme de longa muitas vezes acontece no dia a dia. Encontram uma trama interessante no serviço, ou na universidade. Um roteiro que vai se desenrolar e acontece.
 
 Mas geralmente em uma música existe coreografia, figurino e cenário. 
 Os internacionais como Anne Marie, é do cotidiano também. Mas também existem coreografias e cenários, mas é em um ambiente preparado pra outro lugar.
