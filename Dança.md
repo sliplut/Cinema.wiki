@@ -18,10 +18,10 @@ Quer uma receita pra você estar pronto?
 Então toma essa!
 Aula de Dança
 
-5 minutos de alongamento
-10 minutos de corrida e etc.
-5 minutos de flexão e abdominal.
-10 minutos de exercício pra coordenação motora
-5 minutos de alongamentos
-15 minutos de reflexão do que nós podemos fazer
-10 minutos ora ficara vontade em freestyle, ou dar boas risadas 
+5 minutos de alongamento,
+10 minutos de corrida e etc,
+5 minutos de flexão e abdominal,
+10 minutos de exercício pra coordenação motora,
+5 minutos de alongamentos,
+15 minutos de reflexão do que nós podemos fazer,
+10 minutos ora ficara vontade em freestyle, ou dar boas risadas.
